@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 env:
-  NOTEBOOKS_DIR: project_files
+  NOTEBOOKS_DIR: test.ipynb
   OUTPUT_DIR: report
   RENDER_FORMAT: pdf
 
