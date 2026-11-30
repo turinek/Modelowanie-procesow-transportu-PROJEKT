@@ -7,9 +7,9 @@ on:
     branches: [ main ]
 
 env:
-  NOTEBOOKS_DIR: examples
-  OUTPUT_DIR: _site
-  RENDER_FORMAT: html,pdf
+  NOTEBOOKS_DIR: project_files
+  OUTPUT_DIR: report
+  RENDER_FORMAT: pdf
 
 jobs:
   quarto-render:
